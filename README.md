@@ -116,16 +116,62 @@ Team web app that replaces the charity's paper sheets: donation offers, stock, r
 
 E-commerce website built in a team of two during my internship at JCD Commerce (July 2026).
 
-`Web` `E-commerce` · [Repository](https://github.com/ilyesTxc/Oliv-Or)
+`React` `Node.js` `Express` `MongoDB` · [Repository](https://github.com/ilyesTxc/Oliv-Or)
 </details>
 
 ---
 
 ## 💼 Experience
 
-**Intern — JCD Commerce** · July 2026 · Ariana, Tunisia
-- Built the **Oliv'Or** e-commerce website in a team of two, each developer on their own Git branch
-- Git-based workflow with branches and code review
+### Software Engineering Intern — Web Team
+**JCD Commerce** · July 2026 · Ariana, Tunisia
+
+Full-stack internship in a team of two: built and shipped the **Oliv'Or** e-commerce website.
+
+- Developed REST APIs with **Node.js / Express** and **MongoDB** data models, and the **React** frontend
+- Set up **Google OAuth** sign-in and deployed the app on managed platforms (Vercel, MongoDB Atlas)
+- Applied secure coding practices on the critical paths: authentication, sessions, input validation
+- Git workflow with one branch per developer and code review
+
+`JavaScript` `React` `Node.js` `Express` `MongoDB` `OAuth` `Git`
+
+### Member — Securinets ENIT
+**Cybersecurity club** · ENIT, Tunis
+
+- Learning offensive and defensive security with the club: workshops and security challenges
+- Applying what I learn to my own projects: secure coding, SAST in CI, security reviews
+
+`Cybersecurity` `AppSec` `Web Security` `Linux`
+
+### Team Project — L'espoir des Pauvres
+**Software Engineering course** · ENIT · 2026
+
+- Django web application designed with UML first, then built step by step with AI assistance, every AI mistake documented
+- Business core: double verification of orders, unique references in database transactions, append-only item history
+- Quality: 600+ automated tests, Gherkin scenarios, CI with ruff and bandit (SAST)
+
+`Python` `Django` `MySQL` `pytest` `GitHub Actions` `UML`
+
+---
+
+## 🏆 Achievements
+
+| Recognition | Details |
+| :---: | --- |
+| 🎓 **Engineering school admission** | Admitted to ENIT, one of Tunisia's top engineering schools, through the national competitive exam |
+| 🛒 **Production delivery** | Built and deployed a full e-commerce website (Oliv'Or) during my internship |
+| ✅ **Quality-first team project** | 600+ automated tests and a CI pipeline with SAST on a Django web app |
+| 🛡️ **Security community** | Active member of Securinets, ENIT's cybersecurity club |
+
+---
+
+## ⚔️ Hacking & coding profiles
+
+<p align="center">
+  <a href="https://app.hackthebox.com/profile/HTB_ID"><img src="https://img.shields.io/badge/HackTheBox-HTB__PSEUDO-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black&labelColor=111927" /></a>
+  <a href="https://tryhackme.com/p/THM_PSEUDO"><img src="https://img.shields.io/badge/TryHackMe-THM__PSEUDO-88cc14?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=212c42" /></a>
+  <a href="https://leetcode.com/u/LEETCODE_PSEUDO"><img src="https://img.shields.io/badge/LeetCode-LEETCODE__PSEUDO-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=1a1a1a" /></a>
+</p>
 
 ---
 
@@ -137,12 +183,13 @@ E-commerce website built in a team of two during my internship at JCD Commerce (
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Aladin07-eng28&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aladin07-eng28&layout=donut&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aladin07-eng28&theme=tokyo-night&hide_border=true&area=true" />
+  <a href="https://github.com/Aladin07-eng28?tab=overview">📈 Contribution activity</a>
 </p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aladin07-eng28/Aladin07-eng28/output/github-snake-dark.svg" />
@@ -170,6 +217,14 @@ open_to:
 ```
 
 ---
+
+## 📫 Connect
+
+<p align="center">
+  <a href="mailto:aladin.zbedi@etudiant-enit.utm.tn"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/zbedi-aladin-9a2577383"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Aladin07-eng28"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
 <p align="center">
   <i>"Build it right, then try to break it — that's how you learn to defend it."</i>

@@ -143,7 +143,6 @@ E-commerce website built in a team of two during my internship at JCD Commerce (
 <p align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aladin07-eng28&theme=tokyo-night&hide_border=true&area=true" />
 </p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aladin07-eng28/Aladin07-eng28/output/github-snake-dark.svg" />
